@@ -1,6 +1,6 @@
 # Arup Halder portfolio
 
-Personal portfolio for backend software engineering applications, published with GitHub Pages at <https://beaprogram.github.io/>.
+Personal portfolio for AI and backend software engineering applications, published with GitHub Pages at <https://beaprogram.github.io/>.
 
 It is plain HTML, CSS and a small amount of JavaScript. There is no framework, package manager, bundler or build step. What is in this folder is exactly what gets published.
 
@@ -182,7 +182,7 @@ Both are in the "EXPERIENCE AND EDUCATION" section of `index.html`. Each role or
 
 - **New role:** copy an existing experience `article`, place it first (most recent at the top) and update the title, organisation, dates, one-sentence summary and two or three points.
 - **Dates:** write them out ("July 2024 to May 2025") and keep the machine-readable `datetime` values in step, for example `<time datetime="2024-07">July 2024</time>`.
-- **Education:** update the degree, institution, dates and GPA in the matching `article`. Change "expected January 2027" once the degree is completed.
+- **Education:** update the degree, institution, dates and GPA in the matching `article`. Confirm the December 2026 completion and January 2027 availability wording after graduation.
 - **Skills:** each row in the "SKILLS" section is one category (`dt`) and a comma-separated list (`dd`). Add or remove technologies in the list.
 
 ## Publish
@@ -232,7 +232,7 @@ These projects are kept off the public page until their missing details are conf
 Status as of 27 September 2026.
 
 - [x] **DecisionRail Kafka outbox status.** Implementation and delivery tests are on `main` (commit `a4e554a`), with passing CI and no open pull requests. The page describes it as delivered. Re-check if the repository changes before launch.
-- [x] **Demo links and placeholders.** The Homebase demo link was removed, and the page has no placeholders. OceanSight Edge shows its narrated demo video from `media/`. DecisionRail, Homebase and Dispatch Core link source code only.
+- [x] **Demo links and placeholders.** The Homebase demo link was removed, and the page has no placeholders. OceanSight Edge shows its narrated demo video from `media/`. ExtractCheck links its source and evaluation. DecisionRail, Homebase and Dispatch Core link source code only.
 - [ ] **Implementation explanations.** DecisionRail's details are drawn from its ADR 0001, `PaymentStore.java`, its integration tests and `docs/PROGRESS.md`. Homebase's details are drawn from its CI workflow, test files and `V1__init.sql`. Confirm the wording.
 - [x] **Dispatch Core figures.** Suite run on 27 September 2026 at commit `a80a1ae` with Python 3.14: 156 tests passed; statement coverage is 100% for `quadtree.py` and `routing.py`, 95% for `dispatcher.py` and 98% for the whole package. The page states exactly this. The Dispatch Core README still says 153 tests and lists the dispatcher at 100%.
 - [x] **LinkedIn link.** Opened manually and confirmed; LinkedIn blocks automated checks.
