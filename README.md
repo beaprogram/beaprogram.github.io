@@ -232,7 +232,7 @@ These projects are kept off the public page until their missing details are conf
 Status as of 27 September 2026.
 
 - [x] **DecisionRail Kafka outbox status.** Implementation and delivery tests are on `main` (commit `a4e554a`), with passing CI and no open pull requests. The page describes it as delivered. Re-check if the repository changes before launch.
-- [x] **Demo links and placeholders.** The Homebase demo link was removed, and the page has no placeholders. OceanSight Edge shows its narrated demo video from `media/`. ExtractCheck links its source and evaluation. DecisionRail, Homebase and Dispatch Core link source code only.
+- [x] **Demo links and placeholders.** The Homebase demo link was removed, and the page has no placeholders. OceanSight Edge shows its narrated demo video from `media/`. DecisionRail, Homebase and Dispatch Core link source code only.
 - [ ] **Implementation explanations.** DecisionRail's details are drawn from its ADR 0001, `PaymentStore.java`, its integration tests and `docs/PROGRESS.md`. Homebase's details are drawn from its CI workflow, test files and `V1__init.sql`. Confirm the wording.
 - [x] **Dispatch Core figures.** Suite run on 27 September 2026 at commit `a80a1ae` with Python 3.14: 156 tests passed; statement coverage is 100% for `quadtree.py` and `routing.py`, 95% for `dispatcher.py` and 98% for the whole package. The page states exactly this. The Dispatch Core README still says 153 tests and lists the dispatcher at 100%.
 - [x] **LinkedIn link.** Opened manually and confirmed; LinkedIn blocks automated checks.
