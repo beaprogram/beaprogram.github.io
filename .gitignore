@@ -5,7 +5,7 @@ Arup_Halder_Resume.pdf
 .DS_Store
 
 # Raw media originals stay local. Files meant to be public are copied
-# into media/ (tracked), e.g. media/oceansight-edge-demo.mp4.
+# into media/ (tracked), e.g. media/ledger-sync-demo.mp4.
 Video/
 
 # Local scratch, test-harness and tool files

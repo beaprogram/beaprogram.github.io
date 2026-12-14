@@ -12,7 +12,7 @@ It is plain HTML, CSS and a small amount of JavaScript. There is no framework, p
 | `styles.css` | Layout, colours, typography and responsive rules. |
 | `script.js` | Mobile navigation menu only. Nothing else depends on it. |
 | `favicon.svg` | Browser tab icon ("AH" on white). |
-| `media/` | Published project media: `oceansight-edge-demo.mp4` and its poster frame `oceansight-edge-poster.jpg`. |
+| `media/` | Published project media, such as a demo video and its poster frame. None is published at the moment, so the folder is not in the repository. |
 | `resume.pdf` | The downloadable résumé. Linked from the navigation, introduction and contact section. |
 | `.nojekyll` | Empty file that tells GitHub Pages to publish the files as they are. Do not delete it. |
 | `README.md` | This guide. It is public once the repository is published. |
@@ -33,7 +33,7 @@ Stop it with `Ctrl+C`.
 
 Do not preview by double-clicking `index.html`. Résumé links use the site-root path `/resume.pdf`, which only works through a web server.
 
-Python's preview server does not support partial downloads, so skipping ahead in the OceanSight Edge video may not work locally, and Safari may not play it at all. Check video playback on the published site.
+Python's preview server does not support partial downloads, so skipping ahead in a video may not work locally, and Safari may not play it at all. Check video playback on the published site.
 
 Before publishing a change, check:
 
@@ -142,8 +142,9 @@ A demo video goes inside `div.project__main`, after the evidence points. `preloa
 
 - Set `width` and `height` to the video's real pixel size, so the page does not jump when it loads.
 - Make the poster from a frame of the video itself, for example by pausing it in QuickTime Player, choosing **Edit > Copy**, then **File > New from Clipboard** in Preview and exporting a JPEG about 960 pixels wide.
-- Keep videos small. The OceanSight Edge video is 4.9 MB. GitHub warns about files over 50 MB and rejects files over 100 MB.
-- A narrated video needs captions. The OceanSight Edge video has them burned into the picture.
+- Keep videos small. GitHub warns about files over 50 MB and rejects files over 100 MB.
+- A narrated video needs captions, for example burned into the picture.
+- Show only footage you have the right to publish. Third-party dataset images need a licence that allows redistribution.
 
 ### Feature a project or move it to the supporting list
 
@@ -232,7 +233,7 @@ These projects are kept off the public page until their missing details are conf
 Status as of 27 September 2026.
 
 - [x] **DecisionRail Kafka outbox status.** Implementation and delivery tests are on `main` (commit `a4e554a`), with passing CI and no open pull requests. The page describes it as delivered. Re-check if the repository changes before launch.
-- [x] **Demo links and placeholders.** The Homebase demo link was removed, and the page has no placeholders. OceanSight Edge shows its narrated demo video from `media/`. DecisionRail, Homebase and Dispatch Core link source code only.
+- [x] **Demo links and placeholders.** The Homebase demo link was removed, and the page has no placeholders. The OceanSight Edge demo video and poster were removed on 14 December 2026, because they show TrashCan/JAMSTEC dataset images whose redistribution terms are unverified. Every project links its source code only.
 - [ ] **Implementation explanations.** DecisionRail's details are drawn from its ADR 0001, `PaymentStore.java`, its integration tests and `docs/PROGRESS.md`. Homebase's details are drawn from its CI workflow, test files and `V1__init.sql`. Confirm the wording.
 - [x] **Dispatch Core figures.** Suite run on 27 September 2026 at commit `a80a1ae` with Python 3.14: 156 tests passed; statement coverage is 100% for `quadtree.py` and `routing.py`, 95% for `dispatcher.py` and 98% for the whole package. The page states exactly this. The Dispatch Core README still says 153 tests and lists the dispatcher at 100%.
 - [x] **LinkedIn link.** Opened manually and confirmed; LinkedIn blocks automated checks.
