@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Arup Halder | Backend Software Engineer, Applied AI</title>
-  <meta name="description" content="Backend software engineer in Halifax, Nova Scotia, with applied AI experience. Java, Spring Boot, Python, FastAPI and PostgreSQL projects with measured results.">
+  <meta name="description" content="Backend software engineer in Halifax, Canada. Java, Spring Boot, Python and PostgreSQL projects in distributed systems, information retrieval and applied AI, with measured results.">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Arup Halder">
@@ -15,7 +15,7 @@
   <meta property="og:image" content="https://beaprogram.github.io/media/social-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Arup Halder, backend software engineer with applied AI experience, above a chart of events waiting and then delivered after a Kafka outage">
+  <meta property="og:image:alt" content="Arup Halder, Backend Software Engineer, Applied AI, above a chart of payment events waiting during a Kafka outage and then delivered">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://beaprogram.github.io/">
 
@@ -41,7 +41,7 @@
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand" href="#top">Arup Halder</a>
+      <a class="brand" href="#top"><svg class="brand__mark" viewBox="0 0 34 20" aria-hidden="true" focusable="false"><path class="brand__rise" d="M2 17h6L17 3"/><path class="brand__fall" d="M17 3l7 14h8"/></svg>Arup Halder</a>
       <nav class="site-nav" aria-label="Primary">
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
         <ul class="site-nav__list" id="site-menu">
@@ -58,23 +58,34 @@
 
     <!-- ============ INTRODUCTION ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container">
-        <h1 class="hero__name" id="hero-title">Arup Halder</h1>
-        <p class="hero__role">Backend software engineer with applied AI experience</p>
-        <p class="hero__lead">I build backends that keep data correct when requests repeat or a dependency fails, and AI features with measured results. I study for a Master of Applied Computer Science at Dalhousie University in Halifax and am open to software engineering roles in Canada.</p>
-        <ul class="actions" aria-label="Contact and profiles">
-          <li><a class="button button--primary" href="mailto:aruphalder2526@gmail.com">Email me</a></li>
-          <li><a class="button" href="https://github.com/beaprogram">GitHub</a></li>
-          <li><a class="button" href="https://www.linkedin.com/in/arup-halder">LinkedIn</a></li>
-        </ul>
+      <div class="container hero__grid">
+        <div class="hero__intro">
+          <h1 class="hero__name" id="hero-title">Arup Halder</h1>
+          <p class="hero__role">Backend Software Engineer <span class="hero__bar">|</span> <span class="nowrap">Applied AI</span></p>
+          <p class="hero__lead">I build reliable backend systems and applied AI applications using Java, Spring Boot, Python and PostgreSQL. My work focuses on distributed systems, information retrieval and measurable software reliability.</p>
+          <p class="hero__study">Master of Applied Computer Science student at Dalhousie University, Halifax, Canada.</p>
+          <ul class="actions" aria-label="Main links">
+            <li><a class="button button--primary" href="#projects">View projects</a></li>
+            <li><a class="button" href="https://github.com/beaprogram">GitHub</a></li>
+            <li><a class="button" href="https://www.linkedin.com/in/arup-halder">LinkedIn</a></li>
+            <li><a class="button" href="#contact">Contact</a></li>
+          </ul>
+        </div>
 
         <figure class="outage" aria-labelledby="outage-title">
-          <h2 class="outage__title" id="outage-title">What happened when I stopped Kafka during a load test</h2>
-          <p class="outage__text">None of the 3,000 requests failed. Payment events waited in PostgreSQL while Kafka was down, and all of them arrived within 22 seconds of its return.</p>
-          <svg class="chart chart--wide" viewBox="0 0 1120 340" aria-hidden="true" focusable="false" font-size="15"><rect class="chart__outage" x="363.2" y="14" width="448.1" height="286.0"/><line class="chart__grid" x1="52" x2="1110" y1="220.6" y2="220.6"/><text class="chart__tick" x="44" y="225.8" text-anchor="end">500</text><line class="chart__grid" x1="52" x2="1110" y1="141.1" y2="141.1"/><text class="chart__tick" x="44" y="146.3" text-anchor="end">1,000</text><line class="chart__grid" x1="52" x2="1110" y1="61.7" y2="61.7"/><text class="chart__tick" x="44" y="67.0" text-anchor="end">1,500</text><text class="chart__tick" x="44" y="305.2" text-anchor="end">0</text><polygon class="chart__area" points="52.0,300.0 52.0,300.0 89.3,299.0 114.2,299.0 139.1,299.4 176.5,299.2 201.4,299.2 226.3,299.2 251.2,298.1 288.5,297.1 325.8,292.9 350.7,289.7 388.1,283.6 413.0,263.9 450.3,243.0 475.2,224.8 500.1,206.6 537.4,188.0 562.3,169.9 587.2,150.6 624.6,132.4 649.5,114.3 674.4,96.1 711.7,77.9 736.6,57.4 773.9,35.9 811.3,31.2 836.2,47.2 873.5,68.7 898.4,96.8 935.7,118.9 960.6,140.0 998.0,171.1 1022.9,226.8 1047.8,280.8 1072.7,300.0 1072.7,300.0"/><polyline class="chart__line" points="52.0,300.0 89.3,299.0 114.2,299.0 139.1,299.4 176.5,299.2 201.4,299.2 226.3,299.2 251.2,298.1 288.5,297.1 325.8,292.9 350.7,289.7 388.1,283.6 413.0,263.9 450.3,243.0 475.2,224.8 500.1,206.6 537.4,188.0 562.3,169.9 587.2,150.6 624.6,132.4 649.5,114.3 674.4,96.1 711.7,77.9 736.6,57.4 773.9,35.9 811.3,31.2 836.2,47.2 873.5,68.7 898.4,96.8 935.7,118.9 960.6,140.0 998.0,171.1 1022.9,226.8 1047.8,280.8 1072.7,300.0"/><line class="chart__axis" x1="52" x2="1110" y1="300.0" y2="300.0"/><line class="chart__mark" x1="363.2" x2="363.2" y1="300.0" y2="307.5"/><line class="chart__mark" x1="811.3" x2="811.3" y1="300.0" y2="307.5"/><line class="chart__mark" x1="1085.1" x2="1085.1" y1="300.0" y2="307.5"/><text class="chart__label" x="363.2" y="324.0" text-anchor="middle">Kafka stops</text><text class="chart__label" x="811.3" y="324.0" text-anchor="middle">Kafka answers after 36 s</text><text class="chart__label" x="1096.3" y="324.0" text-anchor="end">All delivered 22 s later</text><text class="chart__label chart__label--out" x="377.2" y="39.5">Kafka is down</text><text class="chart__peak" x="823.3" y="35.2">1,692 events waiting</text></svg>
-          <svg class="chart chart--narrow" viewBox="0 0 360 250" aria-hidden="true" focusable="false" font-size="12"><rect class="chart__outage" x="125.6" y="8" width="126.3" height="212.0"/><line class="chart__grid" x1="38" x2="336" y1="161.1" y2="161.1"/><text class="chart__tick" x="30" y="165.3" text-anchor="end">500</text><line class="chart__grid" x1="38" x2="336" y1="102.2" y2="102.2"/><text class="chart__tick" x="30" y="106.4" text-anchor="end">1,000</text><line class="chart__grid" x1="38" x2="336" y1="43.3" y2="43.3"/><text class="chart__tick" x="30" y="47.5" text-anchor="end">1,500</text><text class="chart__tick" x="30" y="224.2" text-anchor="end">0</text><polygon class="chart__area" points="38.0,220.0 38.0,220.0 48.5,219.3 55.5,219.3 62.5,219.5 73.1,219.4 80.1,219.4 87.1,219.4 94.1,218.6 104.6,217.9 115.1,214.7 122.1,212.3 132.7,207.9 139.7,193.3 150.2,177.7 157.2,164.3 164.2,150.7 174.7,137.0 181.7,123.5 188.8,109.3 199.3,95.7 206.3,82.3 213.3,68.9 223.8,55.3 230.8,40.2 241.3,24.3 251.9,20.7 258.9,32.6 269.4,48.5 276.4,69.4 286.9,85.7 293.9,101.4 304.4,124.5 311.5,165.7 318.5,205.7 325.5,220.0 325.5,220.0"/><polyline class="chart__line" points="38.0,220.0 48.5,219.3 55.5,219.3 62.5,219.5 73.1,219.4 80.1,219.4 87.1,219.4 94.1,218.6 104.6,217.9 115.1,214.7 122.1,212.3 132.7,207.9 139.7,193.3 150.2,177.7 157.2,164.3 164.2,150.7 174.7,137.0 181.7,123.5 188.8,109.3 199.3,95.7 206.3,82.3 213.3,68.9 223.8,55.3 230.8,40.2 241.3,24.3 251.9,20.7 258.9,32.6 269.4,48.5 276.4,69.4 286.9,85.7 293.9,101.4 304.4,124.5 311.5,165.7 318.5,205.7 325.5,220.0"/><line class="chart__axis" x1="38" x2="336" y1="220.0" y2="220.0"/><line class="chart__mark" x1="125.6" x2="125.6" y1="220.0" y2="226.0"/><line class="chart__mark" x1="251.9" x2="251.9" y1="220.0" y2="226.0"/><line class="chart__mark" x1="329.0" x2="329.0" y1="220.0" y2="226.0"/><text class="chart__label" x="125.6" y="239.2" text-anchor="middle">Stopped</text><text class="chart__label" x="251.9" y="239.2" text-anchor="middle">Back</text><text class="chart__label" x="332.5" y="239.2" text-anchor="end">Delivered</text><text class="chart__label chart__label--out" x="131.6" y="23.6">Kafka is down</text></svg>
-          <figcaption class="outage__source">Events waiting for delivery in <a href="#project-decisionrail">DecisionRail</a>, sampled about every two seconds. One laptop, synthetic payments. <a href="https://github.com/beaprogram/Decision-Rail/blob/main/benchmark/results/spread-25-repoutage-20260913T160905Z.backlog.tsv">See the recorded data</a></figcaption>
+          <h2 class="outage__title" id="outage-title">Kafka went down. No payment request failed.</h2>
+          <p class="outage__text">I stopped Kafka, which carries payment events, during a load test of 3,000 requests. Events waited in the database, and all were delivered within 22 seconds of its return.</p>
+          <p class="outage__axis" aria-hidden="true">Payment events waiting for delivery</p>
+          <svg class="chart chart--wide" viewBox="0 0 640 340" aria-hidden="true" focusable="false" font-size="15"><rect class="chart__outage" x="220.4" y="14" width="248.1" height="276.0"/><line class="chart__grid" x1="48" x2="634" y1="213.3" y2="213.3"/><text class="chart__tick" x="40" y="218.6" text-anchor="end">500</text><line class="chart__grid" x1="48" x2="634" y1="136.7" y2="136.7"/><text class="chart__tick" x="40" y="141.9" text-anchor="end">1,000</text><line class="chart__grid" x1="48" x2="634" y1="60.0" y2="60.0"/><text class="chart__tick" x="40" y="65.2" text-anchor="end">1,500</text><text class="chart__tick" x="40" y="295.2" text-anchor="end">0</text><polygon class="chart__area" points="48.0,290.0 48.0,290.0 68.7,289.1 82.5,289.1 96.3,289.4 116.9,289.2 130.7,289.2 144.5,289.2 158.3,288.2 179.0,287.2 199.7,283.1 213.5,280.0 234.1,274.2 247.9,255.2 268.6,235.0 282.4,217.5 296.2,199.8 316.9,181.9 330.7,164.4 344.4,145.9 365.1,128.2 378.9,110.8 392.7,93.3 413.4,75.6 427.2,55.9 447.9,35.2 468.5,30.6 482.3,46.0 503.0,66.7 516.8,93.9 537.5,115.2 551.3,135.6 572.0,165.6 585.7,219.3 599.5,271.4 613.3,290.0 613.3,290.0"/><polyline class="chart__line" points="48.0,290.0 68.7,289.1 82.5,289.1 96.3,289.4 116.9,289.2 130.7,289.2 144.5,289.2 158.3,288.2 179.0,287.2 199.7,283.1 213.5,280.0 234.1,274.2 247.9,255.2 268.6,235.0 282.4,217.5 296.2,199.8 316.9,181.9 330.7,164.4 344.4,145.9 365.1,128.2 378.9,110.8 392.7,93.3 413.4,75.6 427.2,55.9 447.9,35.2 468.5,30.6 482.3,46.0 503.0,66.7 516.8,93.9 537.5,115.2 551.3,135.6 572.0,165.6 585.7,219.3 599.5,271.4 613.3,290.0"/><line class="chart__axis" x1="48" x2="634" y1="290.0" y2="290.0"/><line class="chart__mark" x1="220.4" x2="220.4" y1="290.0" y2="297.5"/><line class="chart__mark" x1="468.5" x2="468.5" y1="290.0" y2="297.5"/><line class="chart__mark" x1="620.2" x2="620.2" y1="290.0" y2="297.5"/><text class="chart__label" x="220.4" y="314.8" text-anchor="middle">0 s</text><text class="chart__tick" x="220.4" y="333.5" text-anchor="middle">Stop command</text><text class="chart__label" x="468.5" y="314.8" text-anchor="middle">36 s</text><text class="chart__tick" x="468.5" y="333.5" text-anchor="middle">Kafka answers</text><text class="chart__label" x="620.2" y="314.8" text-anchor="end">58 s</text><text class="chart__tick" x="620.2" y="333.5" text-anchor="end">All delivered</text><text class="chart__label chart__label--out" x="229.4" y="35.8">Kafka unavailable</text><circle class="chart__dot" cx="468.5" cy="30.6" r="4.8"/><text class="chart__label" x="478.5" y="27.6">1,692 waiting</text></svg>
+          <svg class="chart chart--narrow" viewBox="0 0 354 212" aria-hidden="true" focusable="false" font-size="12.5"><rect class="chart__outage" x="131.5" y="8" width="131.7" height="162.0"/><line class="chart__grid" x1="40" x2="351" y1="125.0" y2="125.0"/><text class="chart__tick" x="32" y="129.4" text-anchor="end">500</text><line class="chart__grid" x1="40" x2="351" y1="80.0" y2="80.0"/><text class="chart__tick" x="32" y="84.4" text-anchor="end">1,000</text><line class="chart__grid" x1="40" x2="351" y1="35.0" y2="35.0"/><text class="chart__tick" x="32" y="39.4" text-anchor="end">1,500</text><text class="chart__tick" x="32" y="174.4" text-anchor="end">0</text><polygon class="chart__area" points="40.0,170.0 40.0,170.0 51.0,169.5 58.3,169.5 65.6,169.6 76.6,169.6 83.9,169.6 91.2,169.6 98.5,168.9 109.5,168.4 120.5,165.9 127.8,164.2 138.8,160.7 146.1,149.6 157.1,137.7 164.4,127.4 171.7,117.1 182.7,106.5 190.0,96.3 197.3,85.4 208.3,75.0 215.6,64.8 222.9,54.5 233.9,44.2 241.2,32.6 252.2,20.4 263.2,17.7 270.5,26.8 281.5,39.0 288.8,54.9 299.8,67.4 307.1,79.4 318.1,97.0 325.4,128.5 332.7,159.1 340.0,170.0 340.0,170.0"/><polyline class="chart__line" points="40.0,170.0 51.0,169.5 58.3,169.5 65.6,169.6 76.6,169.6 83.9,169.6 91.2,169.6 98.5,168.9 109.5,168.4 120.5,165.9 127.8,164.2 138.8,160.7 146.1,149.6 157.1,137.7 164.4,127.4 171.7,117.1 182.7,106.5 190.0,96.3 197.3,85.4 208.3,75.0 215.6,64.8 222.9,54.5 233.9,44.2 241.2,32.6 252.2,20.4 263.2,17.7 270.5,26.8 281.5,39.0 288.8,54.9 299.8,67.4 307.1,79.4 318.1,97.0 325.4,128.5 332.7,159.1 340.0,170.0"/><line class="chart__axis" x1="40" x2="351" y1="170.0" y2="170.0"/><line class="chart__mark" x1="131.5" x2="131.5" y1="170.0" y2="176.2"/><line class="chart__mark" x1="263.2" x2="263.2" y1="170.0" y2="176.2"/><line class="chart__mark" x1="343.7" x2="343.7" y1="170.0" y2="176.2"/><text class="chart__label" x="131.5" y="190.6" text-anchor="middle">0 s</text><text class="chart__tick" x="131.5" y="206.2" text-anchor="middle">Stopped</text><text class="chart__label" x="263.2" y="190.6" text-anchor="middle">36 s</text><text class="chart__tick" x="263.2" y="206.2" text-anchor="middle">Back</text><text class="chart__label" x="347.3" y="190.6" text-anchor="end">58 s</text><text class="chart__tick" x="347.3" y="206.2" text-anchor="end">Delivered</text><text class="chart__label chart__label--out" x="139.0" y="26.1">Kafka is down</text><circle class="chart__dot" cx="263.2" cy="17.7" r="4.0"/></svg>
+          <figcaption class="outage__source">Recorded in <a href="#project-decisionrail">DecisionRail</a> on one laptop with synthetic payments. Kafka was unavailable for 36 seconds, counted from the stop command. <a href="https://github.com/beaprogram/Decision-Rail/blob/main/benchmark/results/spread-25-repoutage-20260913T160905Z.backlog.tsv">See the recorded data</a></figcaption>
         </figure>
+
+        <ul class="proof" aria-label="Strongest results">
+          <li><a href="#project-decisionrail"><strong>1,800 repeated requests, 0 inconsistent answers</strong><span>DecisionRail, payments</span></a></li>
+          <li><a href="#project-homebase"><strong>Matching listings found: 56% to 93%</strong><span>Homebase, first three search results</span></a></li>
+          <li><a href="#project-oceansight"><strong>AI model 72% smaller, accuracy nearly unchanged</strong><span>OceanSight, object detection</span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -87,37 +98,44 @@
         <article class="project" id="project-decisionrail" aria-labelledby="project-decisionrail-title">
           <div class="project__text">
             <h3 class="project__title" id="project-decisionrail-title">DecisionRail</h3>
-            <p class="project__summary">A payment backend that keeps synthetic money correct through retries, races and outages.</p>
-            <dl class="results">
-              <div><dt>0 of 3,000</dt><dd>requests failed in a load test that stopped Kafka</dd></div>
-              <div><dt>0 of 1,800</dt><dd>concurrent retries got a different answer than the original request</dd></div>
-              <div><dt>505</dt><dd>automated tests, 54 of them in a real browser</dd></div>
+            <p class="project__summary">A payment backend that stays correct when requests repeat or a system fails.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>A payment request can arrive twice, or a system can fail halfway through. Either can lead to a double charge or a lost record.</dd></div>
+              <div><dt>What I built</dt><dd>A service that saves each payment, its accounting entries and its outgoing event together. A repeated request receives the original answer.</dd></div>
             </dl>
-            <p class="project__stack">Java 21, Spring Boot, PostgreSQL, Kafka, React</p>
+            <dl class="results">
+              <div><dt>0 of 3,000</dt><dd>requests failed in a load test that included a Kafka outage</dd></div>
+              <div><dt>0 of 1,800</dt><dd>repeated payment requests received a different answer</dd></div>
+            </dl>
+            <p class="project__stack">Java 21, Spring Boot, PostgreSQL, Kafka, React. 505 automated tests.</p>
             <ul class="links">
-              <li><a href="https://github.com/beaprogram/Decision-Rail/releases/download/v0.10.0/visitor-walkthrough.webm">Demo video</a></li>
+              <li><a class="button button--small" href="media/decisionrail-walkthrough.mp4" data-video data-poster="media/decisionrail-full-2000.webp" data-caption="DecisionRail walkthrough, 57 seconds, no sound: sign in, inspect a stored decision, authorize, capture and refund a synthetic payment, then check the accounts.">Watch demo<span class="visually-hidden"> of DecisionRail</span></a></li>
               <li><a href="https://github.com/beaprogram/Decision-Rail">Source code<span class="visually-hidden"> of DecisionRail</span></a></li>
               <li><a href="https://github.com/beaprogram/Decision-Rail/blob/main/docs/architecture.md">Architecture<span class="visually-hidden"> of DecisionRail</span></a></li>
-              <li><a href="https://github.com/beaprogram/Decision-Rail/blob/main/docs/performance.md">Load tests</a></li>
+              <li><a href="https://github.com/beaprogram/Decision-Rail/blob/main/docs/performance.md">Test results<span class="visually-hidden"> of DecisionRail</span></a></li>
             </ul>
           </div>
-          <a class="project__image" href="https://github.com/beaprogram/Decision-Rail/releases/download/v0.10.0/visitor-walkthrough.webm" aria-label="Watch the DecisionRail demo video">
-            <img src="media/decisionrail-1440.webp" srcset="media/decisionrail-720.webp 720w, media/decisionrail-1440.webp 1440w" sizes="(min-width: 900px) 620px, 92vw" width="1440" height="840" loading="lazy" decoding="async" alt="DecisionRail console showing a 30 dollar payment, its approval, the policy version and the reserved funds">
+          <a class="shot" href="media/decisionrail-full-2000.webp" data-caption="DecisionRail operator console. An approved 30 dollar payment with its stored decision and reserved funds. All money is synthetic.">
+            <picture>
+              <source media="(max-width: 599.98px)" srcset="media/decisionrail-close-720.webp" width="720" height="325">
+              <img src="media/decisionrail-1440.webp" srcset="media/decisionrail-720.webp 720w, media/decisionrail-1440.webp 1440w" sizes="(min-width: 900px) 640px, 92vw" width="1440" height="823" loading="lazy" decoding="async" alt="DecisionRail console showing an approved 30 dollar payment, its stored decision and the reserved funds">
+            </picture>
+            <span class="shot__tag">Enlarge<span class="visually-hidden"> the DecisionRail screenshot</span></span>
           </a>
           <details class="project__details">
-            <summary>How DecisionRail works, and its limits</summary>
+            <summary>Architecture, outage timeline and limitations</summary>
             <div class="details-grid">
               <div>
-                <h4>One transaction</h4>
-                <p>The payment, its ledger entries, the idempotency key and an outbox row are saved together in PostgreSQL. A repeated request returns the stored response. The same key with different content returns 409.</p>
+                <h4>Architecture</h4>
+                <p>PostgreSQL saves the payment, its ledger entries and its event in one transaction. A separate worker sends each event to Kafka, in order for each payment, until Kafka confirms it. If a crash causes an event to be sent twice, the receiver ignores the repeat.</p>
               </div>
               <div>
-                <h4>Delivery through an outage</h4>
-                <p>A worker sends each outbox row to Kafka until Kafka confirms it, in order for each payment. A crash can send an event twice, so consumers ignore an event id they have already handled.</p>
+                <h4>Why 25 seconds became 36</h4>
+                <p>The test keeps Kafka off for 25 seconds. The chart shows the whole interruption, from the stop command to the first answer after the restart. Shutting down and starting again account for the other 11 seconds.</p>
               </div>
               <div>
-                <h4>Limits</h4>
-                <p>All money is synthetic. The load tests ran on one laptop with one Kafka server and a database without disk sync, so they show behaviour, not production speed. There is no public instance.</p>
+                <h4>Limitations</h4>
+                <p>All money is synthetic. The load tests ran on one laptop with a single Kafka server, and the database did not wait for disk writes, so they show correct behaviour and not production speed. There is no public instance.</p>
               </div>
             </div>
           </details>
@@ -128,39 +146,44 @@
         <article class="project" id="project-oceansight" aria-labelledby="project-oceansight-title">
           <div class="project__text">
             <h3 class="project__title" id="project-oceansight-title">OceanSight</h3>
-            <p class="project__summary">Finds marine debris in underwater photos, on a CPU.</p>
+            <p class="project__summary">Finds litter in underwater photos on an ordinary computer.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Compressing the detection model to make it smaller broke it: it no longer reported any objects.</dd></div>
+              <div><dt>What I built</dt><dd>The detector, a web app and an API. I traced the fault, repaired the compression and added a quality check that a compressed model must pass.</dd></div>
+            </dl>
             <dl class="results">
-              <div><dt>72% smaller</dt><dd>model after I repaired a compression that found nothing</dd></div>
-              <div><dt>0.274 to 0.268</dt><dd>detection score (mAP50-95) before and after compression</dd></div>
+              <div><dt>72% smaller</dt><dd>model file after the repair, from 12.1 to 3.4 MB</dd></div>
+              <div><dt>0.274 to 0.268</dt><dd>accuracy before and after compression (mAP50-95). The scale runs from 0 to 1 and rewards finding an object and placing its box precisely</dd></div>
             </dl>
             <p class="project__stack">Python, PyTorch, ONNX Runtime, FastAPI, Streamlit</p>
             <ul class="links">
-              <li><a href="https://oceansight-edge.streamlit.app/">Live demo<span class="visually-hidden"> of OceanSight</span></a></li>
+              <li><a class="button button--small" href="https://oceansight-edge.streamlit.app/">Open live demo<span class="visually-hidden"> of OceanSight</span></a></li>
               <li><a href="https://github.com/beaprogram/OceanSight">Source code<span class="visually-hidden"> of OceanSight</span></a></li>
-              <li><a href="https://github.com/beaprogram/OceanSight/blob/main/docs/RESULTS.md">Results and limits</a></li>
+              <li><a href="https://github.com/beaprogram/OceanSight#architecture">Architecture<span class="visually-hidden"> of OceanSight</span></a></li>
+              <li><a href="https://github.com/beaprogram/OceanSight/blob/main/docs/RESULTS.md">Test results<span class="visually-hidden"> of OceanSight</span></a></li>
             </ul>
           </div>
-          <a class="project__image" href="https://oceansight-edge.streamlit.app/" aria-label="Open the OceanSight live demo">
-            <img src="media/oceansight-1440.webp" srcset="media/oceansight-720.webp 720w, media/oceansight-1440.webp 1440w" sizes="(min-width: 900px) 620px, 92vw" width="1440" height="840" loading="lazy" decoding="async" alt="OceanSight draws a green box around a food tin on the sea floor, with a confidence of 0.27">
+          <a class="shot" href="media/oceansight-1440.webp" data-caption="OceanSight marks a food tin on the sea floor. Photo: NOAA Office of Ocean Exploration and Research, 2016 Deepwater Exploration of the Marianas.">
+            <img src="media/oceansight-1440.webp" srcset="media/oceansight-720.webp 720w, media/oceansight-1440.webp 1440w" sizes="(min-width: 900px) 640px, 92vw" width="1440" height="840" loading="lazy" decoding="async" alt="OceanSight draws a green box around a food tin on the sea floor">
+            <span class="shot__tag">Enlarge<span class="visually-hidden"> the OceanSight screenshot</span></span>
           </a>
           <details class="project__details">
-            <summary>How I repaired OceanSight, and its limits</summary>
+            <summary>Architecture, repair and limitations</summary>
             <div class="details-grid">
               <div>
-                <h4>The fault</h4>
-                <p>The first compressed model gave every object a confidence of zero. Box positions and confidence scores shared one rounding step, and positions are hundreds of times larger, so every score was rounded away.</p>
+                <h4>Architecture</h4>
+                <p>Training, validation and test photos come from different videos, so the test does not repeat what the model has seen. The chosen model is exported to ONNX and runs without a graphics card, in a web app or behind an API.</p>
               </div>
               <div>
                 <h4>The repair</h4>
-                <p>Only the convolution layers are compressed now, and the final calculation keeps its precision. The new model must pass a quality check on validation images before it is used.</p>
+                <p>Box positions and confidence scores were rounded together. Positions are hundreds of times larger, so every score became zero. Now only the convolution layers are compressed, and the final calculation keeps its precision.</p>
               </div>
               <div>
-                <h4>Limits</h4>
-                <p>The score is modest and the model misses debris, so a person must review its results. On four photos from another source it found one of four main objects. Compression made the file smaller, not the model faster.</p>
+                <h4>Limitations</h4>
+                <p>The accuracy is modest and the model misses objects, so a person must review its results. On four photos from another source, it found one of four main objects. The compressed model is smaller, not faster.</p>
               </div>
             </div>
           </details>
-          <p class="project__credit">Photo: NOAA Office of Ocean Exploration and Research, 2016 Deepwater Exploration of the Marianas.</p>
         </article>
         <!-- PROJECT END: oceansight -->
 
@@ -168,38 +191,45 @@
         <article class="project" id="project-homebase" aria-labelledby="project-homebase-title">
           <div class="project__text">
             <h3 class="project__title" id="project-homebase-title">Homebase</h3>
-            <p class="project__summary">Housing search that answers questions in plain language from its own listings.</p>
-            <dl class="results">
-              <div><dt>0.56 to 0.93</dt><dd>of the right listings found in the first three results (Recall@3), on 32 held-out questions</dd></div>
-              <div><dt>74% to 0%</dt><dd>of returned listings broke a condition in the question</dd></div>
-              <div><dt>433</dt><dd>automated tests, 25 of them in a real browser</dd></div>
+            <p class="project__summary">Housing search that understands questions in plain language.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Search by meaning alone ignores exact conditions. A question about rentals under $2,000 could also return homes that cost more.</dd></div>
+              <div><dt>What I built</dt><dd>A search that reads price, type, bedrooms and area from the question, applies them as strict filters, then ranks what is left by meaning.</dd></div>
             </dl>
-            <p class="project__stack">Java 21, Spring Boot, Python, FastAPI, PostgreSQL, pgvector, React</p>
+            <dl class="results">
+              <div><dt>56% to 93%</dt><dd>of the matching listings appear in the first three results, on average (Recall@3, 32 test questions)</dd></div>
+              <div><dt>74% to 0%</dt><dd>of the returned listings broke a condition in the question</dd></div>
+            </dl>
+            <p class="project__note"><strong>What is tested:</strong> these numbers measure search. The answers written by the language model are not scored yet.</p>
+            <p class="project__stack">Java 21, Spring Boot, Python, FastAPI, PostgreSQL, pgvector, React. 433 automated tests.</p>
             <ul class="links">
-              <li><a href="https://homebase-frontend-54zw.onrender.com/">Live demo<span class="visually-hidden"> of Homebase</span></a></li>
+              <li><a class="button button--small" href="media/homebase-step-1.webp" data-gallery="homebase">View walkthrough<span class="visually-hidden"> of Homebase</span></a></li>
               <li><a href="https://github.com/beaprogram/Homebase">Source code<span class="visually-hidden"> of Homebase</span></a></li>
               <li><a href="https://github.com/beaprogram/Homebase#architecture">Architecture<span class="visually-hidden"> of Homebase</span></a></li>
-              <li><a href="https://github.com/beaprogram/Homebase/blob/main/ai-service/eval/README.md">Evaluation</a></li>
+              <li><a href="https://github.com/beaprogram/Homebase/blob/main/ai-service/eval/README.md">Test results<span class="visually-hidden"> of Homebase</span></a></li>
             </ul>
-            <p class="project__note">The free demo covers search and saved listings. It sleeps when nobody uses it, and waking it can take a few minutes.</p>
           </div>
-          <a class="project__image" href="https://homebase-frontend-54zw.onrender.com/" aria-label="Open the Homebase live demo">
-            <img src="media/homebase-1440.webp" srcset="media/homebase-720.webp 720w, media/homebase-1440.webp 1440w" sizes="(min-width: 900px) 620px, 92vw" width="1440" height="840" loading="lazy" decoding="async" alt="Homebase search page with a question box, filters and rental listings in Toronto">
+          <a class="shot" href="media/homebase-step-1.webp" data-caption="Step 1 of 3. Rentals under $2,000 with two or more bedrooms: 3 of the 20 synthetic listings match." data-gallery="homebase" data-steps='[["media/homebase-step-2.webp","Step 2 of 3. A listing page with its price, size and description. A visitor can also ask a question about the listings here."],["media/homebase-step-3.webp","Step 3 of 3. A free account lets a visitor save listings."]]'>
+            <picture>
+              <source media="(max-width: 599.98px)" srcset="media/homebase-close-620.webp" width="621" height="381">
+              <img src="media/homebase-search.webp" width="916" height="386" loading="lazy" decoding="async" alt="Homebase filters set to rentals under 2,000 dollars with two or more bedrooms, and matching listings">
+            </picture>
+            <span class="shot__tag">Enlarge<span class="visually-hidden"> the Homebase walkthrough</span></span>
           </a>
           <details class="project__details">
-            <summary>How Homebase answers a question, and its limits</summary>
+            <summary>Architecture, an example question and limitations</summary>
             <div class="details-grid">
               <div>
-                <h4>Filters first, then meaning</h4>
-                <p>Similar text does not understand "under $1,700". The service reads price, type, bedrooms and area from the question, filters in SQL and ranks what is left with vector search.</p>
+                <h4>Architecture</h4>
+                <p>A React site calls a Spring Boot API for search and accounts. A Python service handles questions: PostgreSQL applies the filters, and pgvector ranks the remaining listings by meaning.</p>
               </div>
               <div>
-                <h4>Checked answers</h4>
-                <p>An answer that names an unknown listing or a number the listings do not support is rejected. With no matching listing, the language model is not called at all.</p>
+                <h4>One question, step by step</h4>
+                <p>&ldquo;Two bedroom apartments for rent under $2,000&rdquo; is read as three conditions: rental, two bedrooms, below $2,000. Three listings match, and those are the three it returns. An answer that names an unknown listing or an unsupported number is rejected.</p>
               </div>
               <div>
-                <h4>Limits</h4>
-                <p>The data is 20 synthetic listings. The language model's answers are not scored yet. An AI assistant drafted the test questions, and nobody independent has reviewed them.</p>
+                <h4>Limitations</h4>
+                <p>The data is 20 synthetic listings. An AI assistant drafted the test questions, and nobody independent has reviewed them. The hosted version is unreliable after a period without visitors, so this page shows a walkthrough.</p>
               </div>
             </div>
           </details>
@@ -210,28 +240,28 @@
         <article class="project" id="project-wirecheck" aria-labelledby="project-wirecheck-title">
           <div class="project__text">
             <h3 class="project__title" id="project-wirecheck-title">WireCheck</h3>
-            <p class="project__summary">A wire-transfer simulator for finding out which tests notice which faults.</p>
-            <p>I planted a race condition in a copy: two releases could overwrite the same balance. Every functional suite passed. The run where many payers share one account failed at once.</p>
+            <p class="project__summary">A wire-transfer simulator that shows which kinds of test catch a payment fault.</p>
+            <p><strong>An intentional experiment:</strong> in a separate copy, I added a timing fault that let two transfers overwrite the same balance. The standard tests passed. A test with many payers on one account exposed it.</p>
             <p class="project__stack">Java 21, Spring Boot, PostgreSQL, Selenium, Cucumber, JMeter</p>
             <ul class="links">
-              <li><a href="https://beaprogram.github.io/wirecheck-qa/">Test report</a></li>
-              <li><a href="https://wirecheck.onrender.com/login">Live demo<span class="visually-hidden"> of WireCheck</span></a></li>
-              <li><a href="https://github.com/beaprogram/wirecheck-qa#wirecheck">Demo sign-in details</a></li>
+              <li><a class="button button--small" href="https://beaprogram.github.io/wirecheck-qa/">View test report<span class="visually-hidden"> of WireCheck</span></a></li>
               <li><a href="https://github.com/beaprogram/wirecheck-qa">Source code<span class="visually-hidden"> of WireCheck</span></a></li>
-              <li><a href="https://github.com/beaprogram/wirecheck-qa/blob/main/docs/evidence/phase7-performance-check.md">Evidence</a></li>
+              <li><a href="https://github.com/beaprogram/beaprogram/blob/main/docs/wirecheck-walkthrough.md">Walkthrough<span class="visually-hidden"> of WireCheck</span></a></li>
+              <li><a href="https://github.com/beaprogram/wirecheck-qa/blob/main/docs/evidence/phase7-performance-check.md">Fault evidence<span class="visually-hidden"> of WireCheck</span></a></li>
+              <li><a href="https://wirecheck.onrender.com/login">Live demo<span class="visually-hidden"> of WireCheck</span></a></li>
+              <li><a href="https://github.com/beaprogram/wirecheck-qa#wirecheck">Demo sign-in<span class="visually-hidden"> for WireCheck</span></a></li>
             </ul>
+            <p class="project__note">The live demo can take about 90 seconds to start.</p>
           </div>
           <div class="project__table">
             <table>
-              <caption>Did the test notice the planted race?</caption>
+              <caption>Which tests caught the fault I added on purpose?</caption>
               <thead><tr><th scope="col">Test</th><th scope="col">Result</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Service tests</th><td>76 of 76 passed</td></tr>
-                <tr><th scope="row">API tests</th><td>37 of 37 passed</td></tr>
-                <tr><th scope="row">Cucumber scenarios</th><td>31 of 31 passed</td></tr>
-                <tr><th scope="row">Load, 1 minute</th><td>Passed</td></tr>
-                <tr><th scope="row">Load, 5 minutes</th><td class="found">1 error in 5,020 requests</td></tr>
-                <tr><th scope="row">Shared account, 1 minute</th><td class="found">475 failed requests</td></tr>
+                <tr><th scope="row">Service, API and scenario tests</th><td>144 of 144 passed, fault missed</td></tr>
+                <tr><th scope="row">General load, 1 minute</th><td>Passed, fault missed</td></tr>
+                <tr><th scope="row">General load, 5 minutes</th><td class="found">Caught: 1 error in 5,020 requests</td></tr>
+                <tr><th scope="row">Many payers on one account, 1 minute</th><td class="found">Caught: 475 failed requests</td></tr>
               </tbody>
             </table>
           </div>
@@ -242,37 +272,27 @@
           <!-- PROJECT START: hfx-connect -->
           <article class="project project--short" id="project-hfx-connect" aria-labelledby="project-hfx-connect-title">
             <h3 class="project__title" id="project-hfx-connect-title">HFX Connect</h3>
-            <p class="project__summary">A directory of Halifax community services with nearby search and moderation.</p>
-            <ul class="points">
-              <li>An indexed PostGIS query finds services within a distance.</li>
-              <li>Moderation locks the database row first, so two moderators cannot decide the same report.</li>
-              <li>1,300 automated tests pass in CI.</li>
-            </ul>
+            <p class="project__summary">A directory of Halifax community services, searchable by distance.</p>
+            <p>An indexed PostGIS query finds services nearby. Row locking stops two moderators from deciding the same report. 1,300 automated tests pass. It runs locally and is not online yet.</p>
             <p class="project__stack">Java 21, Spring Boot, PostgreSQL with PostGIS, Next.js</p>
             <ul class="links">
               <li><a href="https://github.com/beaprogram/hfx-connect">Source code<span class="visually-hidden"> of HFX Connect</span></a></li>
               <li><a href="https://github.com/beaprogram/hfx-connect#architecture">Architecture<span class="visually-hidden"> of HFX Connect</span></a></li>
-              <li><a href="https://github.com/beaprogram/hfx-connect/tree/main/docs/decisions">Design decisions</a></li>
+              <li><a href="https://github.com/beaprogram/hfx-connect/tree/main/docs/decisions">Design decisions<span class="visually-hidden"> of HFX Connect</span></a></li>
             </ul>
-            <p class="project__note">Not online yet. It runs locally.</p>
           </article>
           <!-- PROJECT END: hfx-connect -->
 
           <!-- PROJECT START: agent-platform -->
           <article class="project project--short" id="project-agent-platform" aria-labelledby="project-agent-platform-title">
             <h3 class="project__title" id="project-agent-platform-title">Agent Platform</h3>
-            <p class="project__summary">A serverless assistant on AWS that decides when to use a tool. Built for a cloud architecture course.</p>
-            <ul class="points">
-              <li>It chooses between three tools and stops after five steps at most.</li>
-              <li>Each answer returns the passages it used, with their source and score.</li>
-              <li>The agent loop uses no framework, and Terraform creates every AWS resource.</li>
-            </ul>
+            <p class="project__summary">A serverless AI assistant on AWS that decides when to use a tool.</p>
+            <p>It chooses between three tools, stops after five steps at most and shows the sources it used. Cloud architecture coursework, run in a course account, so there is no public demo.</p>
             <p class="project__stack">Python, AWS Lambda, API Gateway, DynamoDB, Terraform</p>
             <ul class="links">
               <li><a href="https://github.com/beaprogram/agent-platform">Source code<span class="visually-hidden"> of Agent Platform</span></a></li>
               <li><a href="https://github.com/beaprogram/agent-platform#architecture">Architecture<span class="visually-hidden"> of Agent Platform</span></a></li>
             </ul>
-            <p class="project__note">It ran in a course lab account, so there is no public demo.</p>
           </article>
           <!-- PROJECT END: agent-platform -->
         </div>
@@ -280,25 +300,25 @@
     </section>
 
     <!-- ============ RESEARCH AND OPEN SOURCE ============ -->
-    <section class="section section--tint" id="research" aria-labelledby="research-title">
+    <section class="section section--dark" id="research" aria-labelledby="research-title">
       <div class="container">
         <h2 class="section__title" id="research-title">Research and open source</h2>
         <div class="columns">
           <article>
             <h3>DCode, Dalhousie University</h3>
-            <p>A research tool that checks whether code still follows its intended architecture. Seven of my pull requests are merged in the team's private repository.</p>
-            <p>In a case study on Spring Framework, I added a deliberate design violation. All 1,077 functional tests that ran still passed. DCode reported it.</p>
+            <p class="research__finding">1,077 functional tests passed. DCode still found the design violation.</p>
+            <p>DCode is a research tool that checks whether code follows its intended architecture. For a case study on Spring Framework, I added a design violation on purpose. Every functional test that ran still passed, and DCode reported it.</p>
             <ul class="links">
-              <li><a href="https://github.com/beaprogram/spring-framework/blob/case-study/spring-expression-architecture/case-study/README.md">Read the case study</a></li>
+              <li><a class="button button--small" href="https://github.com/beaprogram/spring-framework/blob/case-study/spring-expression-architecture/case-study/README.md">Read the Spring case study</a></li>
             </ul>
           </article>
-          <article>
-            <h3>BlueSeer ERP</h3>
-            <p>An open refactoring pull request to an open-source Java system.</p>
-            <ul class="links">
-              <li><a href="https://github.com/blueseerERP/blueseer/pull/177">See the pull request</a></li>
-            </ul>
-          </article>
+          <div class="contributions">
+            <h3>Contributions</h3>
+            <dl>
+              <div><dt>DCode</dt><dd>Seven of my pull requests are merged in the team's private repository.</dd></div>
+              <div><dt>BlueSeer ERP</dt><dd>A refactoring of an open-source Java system, <a href="https://github.com/blueseerERP/blueseer/pull/177">proposed in an open pull request</a>.</dd></div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
@@ -317,7 +337,7 @@
           <div><dt>Testing</dt><dd>JUnit, Testcontainers, pytest, Playwright, Selenium, JMeter, k6</dd></div>
         </dl>
         <h3 class="education__title">Education</h3>
-        <dl class="skills">
+        <dl class="skills skills--education">
           <div><dt>Dalhousie University</dt><dd>Master of Applied Computer Science, Halifax, Nova Scotia</dd></div>
           <div><dt>Future Institute of Engineering and Management</dt><dd>B.Tech in Computer Science and Engineering, Kolkata, India</dd></div>
         </dl>
